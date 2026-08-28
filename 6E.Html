@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details - URK24CS1170</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+        .student {
+            margin: 15px auto;
+            padding: 10px;
+            width: 400px;
+            border: 10px solid rgb(251, 9, 9);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Student Details - URK24CS1170</h1>
+    <div id="students"></div>
+
+    <script>
+        
+        var students = [
+            {
+                name: "John",
+                regno: "URK21CS1034",
+                dob: 1998
+            },
+            {
+                name: "Ram",
+                regno: "URK24CS1154",
+                dob: 2001
+            },
+            {
+                name: "David",
+                regno: "URK23CS1131",
+                dob: 1997
+            }
+        ];
+
+   
+        var container = document.getElementById("students");
+
+     
+        students.forEach(function(student) {
+         
+            container.innerHTML += `
+                <div class="student">
+                    <p><strong>Name:</strong> ${student.name}</p>
+                    <p><strong>Register No:</strong> ${student.regno}</p>
+                    <p><strong>DOB:</strong> ${student.dob}</p>
+                </div>
+            `;
+        });
+    </script>
+</body>
+</html>

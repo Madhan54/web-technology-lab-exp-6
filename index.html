@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digital clock - URK24CS1170</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 200px;
+        }
+        #clock {
+            font-size: 80px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Digital clock - URK24CS1170</h1>
+    <div id="clock"></div>
+
+    <script>
+        function display() {
+            var d = new Date(); // Corrected "Date" capitalization
+            var h = d.getHours();
+            var m = d.getMinutes();
+            var s = d.getSeconds();
+            
+            // Updates the div with the current time string
+            document.getElementById("clock").innerHTML = h + ":" + m + ":" + s;
+        }
+        
+        display(); // Runs the function immediately on load
+        setInterval(display, 1000); // Runs the function every 1 second
+    </script>
+</body>
+</html>
